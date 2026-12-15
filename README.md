@@ -20,6 +20,8 @@ The resulting gain mapped JPGs have been validated using a MacBook Pro M3 (Sonom
   * "Pure-Python SDR to Google Ultra HDR JPEG (gain map) converter"
 * [HDR Image Transcoder](https://github.com/Yuuichu/hdr-image-transcoder/tree/main) - by [Yuuichu](https://github.com/Yuuichu)
   * "Convert HDR images between modern HDR still-image formats."
+ * [Image Tool+](https://d1v1b.com/en/products/image-tool) - by [d1v1b](https://github.com/d1v1b)
+ * macOS 12+ app ([App Store](https://apps.apple.com/app/id1524216218)): batch-convert HEIC/PNG/JPG/GIF to WebP, AVIF and JPEG XL, preserving HDR, gain maps and wide gamut. Resizing, watermarking, background removal and renaming. 100% local, one-time purchase.
 * [gainmaps.com](https://gainmaps.com) - Convert an image and much more (including the [ultra-text agent skill](https://gainmaps.com/developers))
   * the [repo for gainmaps.com](https://github.com/kirkstrobeck/gainmaps.com) by [kirkstrobeck](https://github.com/kirkstrobeck)
 * [SMPTE STANDARD : Dynamic Metadata for Color Volume Transform — Application #5](https://pub.smpte.org/doc/st2094-50/20260824-pub/)
